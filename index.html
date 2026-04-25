@@ -28,39 +28,58 @@
 
     <div id="about" class="card">
         <h2>About Me</h2>
-        <p>I am an 18-year-old BSIT student passionate about programming and web development.</p>
+        <p>I am an 18-year-old BSIT student passionate about programming and web development, dedicated to building my skills and becoming a successful IT professional and entrepreneur.</p>
     </div>
+
         
     <div id="projects" class="card">
         <h2>Projects</h2>
 
-             <div class="project-box">
-                <img src="images/project1.png" alt="Navigation Bar Project">
-                <h3>Navigation Bar Website</h3>
-                <p>Clean UI design</p>
-                <a href="images/project1.png" class="btn" target="_blank">View</a>
-            </div>
+        <div class="project-box">
+          <a href="images/project1.png" target="_blank">
+          <img src="images/project1.png" alt="Project">
+          </a>
+          <h3>Navigation Bar Website</h3>
+          <p>Clean UI design</p>
+          <a href="images/project1.png" class="btn" target="_blank">View</a>
+       </div>
 
-             <div class="project-box">
-                <img src="images/project2.png" alt="Wireframe Blueprint Project">
-                <h3>Wireframe Blueprint</h3>
-                <p>UI planning</p>
-                <a href="images/project2.png" class="btn" target="_blank">View</a>
-            </div>
-        </div>
-    </div>
+    <div class="project-box">
+          <a href="images/project2.png" target="_blank">
+          <img src="images/project2.png" alt="Project">
+          </a>
+          <h3>Navigation Bar Website</h3>
+          <p>Clean UI design</p>
+          <a href="images/project2.png" class="btn" target="_blank">View</a>
+       </div>
+
 
     <div id="contact" class="card">
-        <h2>Contact</h2>
-        <p>Email: echristianalfred@email.com</p>
-        <a href="mailto:echristianalfred@email.com" class="btn">Message Me</a>
+    <h2>Contact</h2>
     </div>
 
+    <form id="contact-form">
+        <input type="text" name="name" placeholder="Your name" required>
+
+        <input type="email" name="email" placeholder="Your Email" required>
+
+        <textarea name="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+    </form>
+
 </div>
+
 
 <div class="footer">
     <p>© 2026 Christian | Portfolio</p>
 </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  emailjs.init("aHsKPeoqt2zehFIvh");
+</script>
 
 <script src="script.js"></script>
 
